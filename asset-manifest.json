@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ReactEventPage/static/css/main.40b82aab.css",
+    "main.js": "/ReactEventPage/static/js/main.e83e558b.js",
+    "static/js/453.f4fcea69.chunk.js": "/ReactEventPage/static/js/453.f4fcea69.chunk.js",
+    "index.html": "/ReactEventPage/index.html",
+    "main.40b82aab.css.map": "/ReactEventPage/static/css/main.40b82aab.css.map",
+    "main.e83e558b.js.map": "/ReactEventPage/static/js/main.e83e558b.js.map",
+    "453.f4fcea69.chunk.js.map": "/ReactEventPage/static/js/453.f4fcea69.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.40b82aab.css",
+    "static/js/main.e83e558b.js"
+  ]
+}
